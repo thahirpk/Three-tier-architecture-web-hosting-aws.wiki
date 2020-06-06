@@ -1,0 +1,1 @@
+![Designing a Three-Tier Architecture in AWS](https://photos.app.goo.gl/cmyQPEB1W6GXzB2G8)
